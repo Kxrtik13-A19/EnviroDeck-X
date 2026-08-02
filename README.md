@@ -1,6 +1,6 @@
 # 🌍 EnviroDeck X: The Cybernetic Control Hub
 
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen) ![Hardware](https://img.shields.io/badge/Hardware-X--Tier-blue) ![License](https://img.shields.io/badge/License-MIT-purple) ![Stardance](https://img.shields.io/badge/Stardance-Pending_Review-orange)
+![Build Status](https://img.shields.io/badge/build-passing-brightgreen) ![Hardware](https://img.shields.io/badge/Hardware-X--Tier-blue) ![License](https://img.shields.io/badge/License-MIT-purple) 
 
 **EnviroDeck X** is an advanced, fully custom hardware command center designed for the Stardance X-Tier track. Bridging the gap between software macro execution and physical environment automation, this device acts as a low-level bridge for triggering digital commands, polling environmental sensors, and actuating physical security mechanisms. 
 
