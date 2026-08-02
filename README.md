@@ -1,6 +1,6 @@
 # 🌍 EnviroDeck X: The Cybernetic Control Hub
 
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen) ![Hardware](https://img.shields.io/badge/Hardware-X--Tier-blue) ![License](https://img.shields.io/badge/License-MIT-purple) 
+![Build Status](https://img.shields.io/badge/build-passing-brightgreen) ![Hardware](https://img.shields.io/badge/Hardware-X--Tier-blue) ![License](https://img.shields.io/badge/License-MIT-purple)
 
 **EnviroDeck X** is an advanced, fully custom hardware command center designed for the Stardance X-Tier track. Bridging the gap between software macro execution and physical environment automation, this device acts as a low-level bridge for triggering digital commands, polling environmental sensors, and actuating physical security mechanisms. 
 
@@ -99,8 +99,6 @@ The firmware is written directly for the RP2040, prioritizing low latency.
 ---
 
 ## 🔌 Pinout & I/O Mapping
-
-*(Ensure these match your KiCad schematic before final compilation)*
 
 | RP2040 Pin | Component / Function | Protocol |
 | :--- | :--- | :--- |
