@@ -124,4 +124,3 @@ While the current X-Tier iteration focuses on localized environmental monitoring
 - [ ] **Expanded Matrix:** Designing a V2 PCB to accommodate a 12-key setup.
 
 ---
-*EnviroDeck X was designed and engineered for the Hack Club Stardance Event.*
