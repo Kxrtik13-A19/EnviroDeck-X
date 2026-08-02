@@ -1,3 +1,14 @@
+============================================================
+      ______           _           _____             _
+     |  ____|         (_)         |  __ \           | |
+     | |__   _ ____   _ _ __ ___  | |  | | ___  ___| | __
+     |  __| | '_ \ \ / | '__/ _ \ | |  | |/ _ \/ __| |/ /
+     | |____| | | \ V /| | | (_) || |__| |  __/ (__|   <
+     |______|_| |_|\_/ |_|  \___/ |_____/ \___|\___|_|\_\
+============================================================
+              // C E N T R A L  C O M M A N D //
+                   [ P E R I M E T E R: ARMED ]
+
 # 🌍 EnviroDeck X: The Cybernetic Control Hub
 
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen) ![Hardware](https://img.shields.io/badge/Hardware-X--Tier-blue) ![License](https://img.shields.io/badge/License-MIT-purple)
